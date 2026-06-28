@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Count the total number of properties in a book object</h1>
+
+    <script>
+        function countProps(){
+            let book ={
+                title : "JS Basic",
+                author : "John",
+                price : 200
+            };
+            console.log(Object.keys(book).length);
+            
+        }
+        countProps();
+    </script>
+</body>
+</html>
